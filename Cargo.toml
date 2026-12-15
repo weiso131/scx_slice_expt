@@ -1,0 +1,16 @@
+[package]
+name = "scx_exp"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-only"
+description = "Round-robin sched_ext scheduler that measures one task's per-run time against its slice"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+ctrlc = { version = "3", features = ["termination"] }
+libbpf-rs = "=0.27.2"
+scx_utils = "=1.1.5"
+
+[build-dependencies]
+scx_cargo = "=1.1.5"

@@ -1,0 +1,11 @@
+stress-ng --cpu 2 --taskset 2, target 166805, slice 100us, 120s
+target pid 166805 slice 100000 ns (100.000 us), tracking 120.1s
+bpf: samples 17148 dropped 0 slice_mismatch 2
+samples csv: results/samples_166805_100000ns_1797223445.csv
+
+reason           count        mean      stddev         min         p50         p90         p99         max   (us)
+sleep                2      64.760      61.700       3.060     126.459     126.459     126.459     126.459
+expired          17145     999.169      13.551     364.310     999.592    1000.384    1001.788    1029.924
+preempt              0
+expired_keep         1     957.519       0.000     957.519     957.519     957.519     957.519     957.519
+slice_end        17146     999.166      13.554     364.310     999.592    1000.384    1001.788    1029.924
